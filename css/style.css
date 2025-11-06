@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Genos:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Styles for Mobile Site */
+@media screen and (max-width: 60em) {
+      /* Base Body Style */
+    body {
+        font-family: 'Genos', sans-serif;
+        background-color: #fff8f0;
+    }
+    
+    hr {
+        border: 1px solid #1e1e24;
+    }
+
+    /* Header & Hero */
+    header {
+        text-align: center;
+    }
+
+    .label {
+        max-width: 400px;
+    }
+    
+    h1 {
+        font-size: 50px;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    #hero {
+        background-color: #ffcf90;
+        padding:20px;
+        border:3px solid #1e1e24;
+        border-radius: 40px;
+    }
+
+    #hero img {
+        border:3px solid black;
+        border-radius: 40px;
+    }
+
+
+    /* Projects */
+
+    h2 {
+        text-align: center;
+    }
+
+    .songs {
+        margin-top: 30px;
+        background-color: #ffcf90;
+        padding:20px;
+        border:3px solid #1e1e24;
+        border-radius: 40px;
+    }
+
+    .artist_logo {
+        margin-top: 50px;
+        margin-bottom: 50px;
+        align-items: center;
+        max-width: 400px;
+    }
+
+    .songs video {
+        border: 3px solid black;
+        border-radius: 40px;
+        max-width: 300px;
+        max-height: 400px;
+    }
+
+    .artist_logo {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    figure {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+figcaption {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 2rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+}
+
+    /* Reviews */
+
+    /* Footer */
+
+    footer {
+        text-align: center;
+        background-color: #ffcf90;
+        padding:20px;
+        border:3px solid #1e1e24;
+        border-radius: 40px;
+    }
+
+}
+
+/* Header & Hero */
+
+/* Projects */
+
+/* Reviews */
+
+/* Footer */
+
+
+/* Media state for Desktop site */
+@media (min-width: 1000px) {
+
+    /* Base Body Style */
+    body {
+        font-family: 'Genos', sans-serif;
+        background-color: #fff8f0;
+    }
+    
+    hr {
+        border: 1px solid #1e1e24;
+    }
+
+    /* Header & Hero */
+    header {
+        text-align: center;
+    }
+
+    .label {
+        max-width: 400px;
+    }
+    
+    h1 {
+        font-size: 50px;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    #hero {
+        background-color: #ffcf90;
+        padding:20px;
+        border:3px solid #1e1e24;
+        border-radius: 40px;
+    }
+
+    #hero img {
+        border:3px solid black;
+        border-radius: 40px;
+    }
+
+
+    /* Projects */
+
+    h2 {
+        text-align: center;
+    }
+
+    .songs {
+        margin-top: 30px;
+        background-color: #ffcf90;
+        padding:20px;
+        border:3px solid #1e1e24;
+        border-radius: 40px;
+    }
+
+    .artist_logo {
+        margin-top: 50px;
+        margin-bottom: 50px;
+        align-items: center;
+        max-width: 400px;
+    }
+
+    .songs video {
+        border: 3px solid black;
+        border-radius: 40px;
+        max-width: 300px;
+        max-height: 400px;
+    }
+
+    .artist_logo {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    figure {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+figcaption {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 2rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+}
+
+    /* Reviews */
+
+    /* Footer */
+
+    footer {
+        text-align: center;
+        background-color: #ffcf90;
+        padding:20px;
+        border:3px solid #1e1e24;
+        border-radius: 40px;
+    }
+
+}
